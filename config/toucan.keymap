@@ -57,10 +57,10 @@
         clip {
             display-name = "CLIP";
             bindings = <
-                &kp TAB     &kp L       &kp J  &kp Q     &kp E   &kp LC(LALT)  &none   &none  &none  &none  &none    &kp ESC
-                &kp LALT    &kp C       &kp X  &kp Y     &kp B   &kp P         &none   &none  &none  &none  &none    &none
-                &kp LSHIFT  &kp LC(N0)  &kp U  &kp LC(Z) &kp R   &kp M         &none   &none  &none  &none  &kp DEL  &to 0
-                                               &kp LCTRL &kp Z   &kp SPACE     &kp RET &none  &none
+                &kp TAB     &kp F13  &kp F14  &kp F15    &kp E    &kp LC(LALT)  &none   &none  &none  &none  &none    &kp ESC
+                &kp LALT    &kp F16  &kp F21  &kp F20    &kp R    &kp F17       &none   &none  &none  &none  &none    &none
+                &kp LSHIFT  &kp F22  &kp F23  &kp LC(Z)  &kp F18  &kp F19       &none   &none  &none  &none  &kp DEL  &to 0
+                                              &kp LCTRL  &kp Z    &kp SPACE     &kp RET &none  &none
             >;
         };
 
